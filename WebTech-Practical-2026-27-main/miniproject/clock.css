@@ -1,0 +1,4 @@
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: Arial, sans-serif; color: white; background: #172554; }
+.clock-box { text-align: center; padding: 35px; }
+#clock { font-size: clamp(42px, 10vw, 72px); font-weight: bold; letter-spacing: 3px; }
+a { color: #bfdbfe; }
